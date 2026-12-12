@@ -7,7 +7,10 @@ bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
 ## Como funciona
 
 1. A planilha é a fonte dos números: saldos por conta, lançamentos e status.
-2. A IA lê os extratos via Open Finance, propõe classificações e calcula.
+2. A IA recebe os extratos pela fonte que quem opera escolher — Open
+   Finance, e-mail, print, formulário ou outra ferramenta de leitura —,
+   propõe classificações e calcula. A fonte muda o acesso aos dados, não
+   o processo.
 3. Ao alterar a planilha, o nível de autonomia da IA é um parâmetro de
    quem opera: começa acompanhado, alteração a alteração, e pode crescer
    com a confiança até a rodada autônoma com relatório.

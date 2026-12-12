@@ -1,4 +1,13 @@
-# Leitura via Open Finance (Pluggy)
+# Fontes de dados: de onde vêm os extratos
+
+A fonte é escolha de quem opera. Open Finance (via Pluggy, no Brasil) é
+uma opção; extrato por e-mail, print enviado à IA, formulário preenchido
+manualmente ou outra ferramenta de leitura servem igual — inclusive para
+quem não tem Open Finance, por não morar no Brasil. O processo é o mesmo;
+só muda como a IA acessa os dados.
+
+As travas abaixo nasceram da leitura via Open Finance, mas valem para
+qualquer fonte:
 
 - Antes de ler qualquer item, conferir titular e conta na identidade.
   Bancos iguais de pessoas diferentes são a armadilha clássica.
