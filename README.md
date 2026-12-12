@@ -8,8 +8,9 @@ bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
 
 1. A planilha é a fonte dos números: saldos por conta, lançamentos e status.
 2. A IA lê os extratos via Open Finance, propõe classificações e calcula.
-3. Ao alterar a planilha, a IA acompanha alteração a alteração, conta por
-   conta, com aprovação de quem opera.
+3. Ao alterar a planilha, o nível de autonomia da IA é um parâmetro de
+   quem opera: começa acompanhado, alteração a alteração, e pode crescer
+   com a confiança até a rodada autônoma com relatório.
 4. Cada decisão que muda o método vira um registro em `decisoes/`.
 
 ## Arquivos
