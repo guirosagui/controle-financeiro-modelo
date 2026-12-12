@@ -15,8 +15,8 @@ bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
 
 ## Arquivos
 
-- `processo.md` — a rotina diária, passo a passo
-- `regras-de-classificacao.md` — Conta, Centro de Custo, Descrição e Status
-- `pluggy.md` — leitura via Open Finance e suas travas
-- `decisoes/` — registro de decisões do método, com contexto e justificativa
-- `AGENTS.md` — instruções para a IA de quem adotar o modelo
+- [`processo.md`](processo.md) — a rotina diária, passo a passo
+- [`regras-de-classificacao.md`](regras-de-classificacao.md) — Conta, Centro de Custo, Descrição e Status
+- [`pluggy.md`](pluggy.md) — leitura via Open Finance e suas travas
+- [`decisoes/`](decisoes/) — registro de decisões do método, com contexto e justificativa
+- [`AGENTS.md`](AGENTS.md) — instruções para a IA de quem adotar o modelo
