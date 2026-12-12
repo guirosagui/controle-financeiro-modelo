@@ -1,0 +1,20 @@
+# Modelo de Controle Financeiro Familiar
+
+Sistema de gestão financeira familiar operado com IA. Este repositório guarda
+apenas instruções e regras do método — nenhum dado pessoal, saldo ou conta
+bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
+
+## Como funciona
+
+1. A planilha é a fonte dos números: saldos por conta, lançamentos e status.
+2. A IA lê os extratos via Open Finance, propõe classificações e calcula.
+3. Ao alterar a planilha, a IA acompanha alteração a alteração, conta por
+   conta, com aprovação de quem opera.
+4. Cada decisão que muda o método vira um registro em `decisoes/`.
+
+## Arquivos
+
+- `processo.md` — a rotina diária, passo a passo
+- `regras-de-classificacao.md` — Conta, Centro de Custo, Descrição e Status
+- `pluggy.md` — leitura via Open Finance e suas travas
+- `decisoes/` — registro de decisões do método, com contexto e justificativa
