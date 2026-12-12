@@ -18,3 +18,4 @@ bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
 - `regras-de-classificacao.md` — Conta, Centro de Custo, Descrição e Status
 - `pluggy.md` — leitura via Open Finance e suas travas
 - `decisoes/` — registro de decisões do método, com contexto e justificativa
+- `AGENTS.md` — instruções para a IA de quem adotar o modelo
