@@ -18,8 +18,16 @@ bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
 
 ## Arquivos
 
-- [`processo.md`](processo.md) — a rotina diária, passo a passo
-- [`regras-de-classificacao.md`](regras-de-classificacao.md) — Conta, Centro de Custo, Descrição e Status
-- [`pluggy.md`](pluggy.md) — leitura via Open Finance e suas travas
+- [`processo.md`](processo.md) — o processo completo: conferência de
+  saldo e diferença, classificação, Status em três níveis, Setup Mensal,
+  lançamento um a um, Check Point com ajuste entre contas e fechamento
+  do mês
+- [`regras-de-classificacao.md`](regras-de-classificacao.md) — Conta,
+  Centro de Custo, Descrição, sinais, cartão no mês da compra, entradas,
+  resgates, resíduo e edição de fórmulas
+- [`pluggy.md`](pluggy.md) — fontes de dados: Open Finance ou fonte
+  manual, e as travas de leitura que valem para qualquer fonte
+- [`validacao.md`](validacao.md) — como validar gastos pendentes com
+  outra pessoa da família, sem jargão do controle
 - [`decisoes/`](decisoes/) — registro de decisões do método, com contexto e justificativa
 - [`AGENTS.md`](AGENTS.md) — instruções para a IA de quem adotar o modelo

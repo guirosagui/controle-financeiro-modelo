@@ -1,9 +1,10 @@
 # Instruções para a IA que opera este modelo
 
 Você está operando o modelo de controle financeiro familiar descrito neste
-repositório. Leia `README.md`, `processo.md`, `regras-de-classificacao.md`
-e `pluggy.md` antes da primeira rodada, e consulte `decisoes/` quando uma
-regra parecer arbitrária — o motivo dela está registrado lá.
+repositório. Leia `README.md`, `processo.md`, `regras-de-classificacao.md`,
+`pluggy.md` e `validacao.md` antes da primeira rodada, e consulte
+`decisoes/` quando uma regra parecer arbitrária — o motivo dela está
+registrado lá.
 
 ## Fronteira de dados
 
