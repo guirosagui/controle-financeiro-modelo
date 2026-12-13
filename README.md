@@ -16,6 +16,18 @@ bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
    com a confiança até a rodada autônoma com relatório.
 4. Cada decisão que muda o método vira um registro em `decisoes/`.
 
+## Como começar
+
+Entregue este repositório à sua IA de preferência e cole este prompt:
+
+> Quero adotar o modelo de controle financeiro familiar deste repositório.
+> Leia o `AGENTS.md`, o `agente.md` e o `setup.md` e conduza o setup
+> comigo, passo a passo: inventário das minhas contas e cartões, escolha
+> da fonte de dados e proposta de Contas, Centros de Custo e Descrições
+> a partir do extrato do meu último mês. Não presuma nada sobre a minha
+> família — pergunte. Começamos no nível de autonomia acompanhado:
+> você propõe, eu aprovo, alteração a alteração.
+
 ## Arquivos
 
 - [`processo.md`](processo.md) — o processo completo: conferência de
