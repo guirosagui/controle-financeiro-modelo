@@ -1,0 +1,73 @@
+# Setup do agente — guia de instalação
+
+O setup é a etapa em que o modelo genérico vira o agente de uma família
+específica. Ele é conduzido pela IA, em conversa com quem vai operar, e
+termina com a primeira rodada acompanhada. Nada do que é definido aqui vai
+para este repositório: contas, mapeamentos e valores vivem na memória
+privada do agente daquela família e na planilha dela.
+
+## 1. Inventário — contas, cartões e fonte de dados
+
+Quem opera diz quais contas bancárias e cartões a família tem, de quem é
+cada um, e por qual fonte os dados vão chegar: Open Finance, extrato por
+e-mail, print enviado à IA, formulário manual ou outra ferramenta de
+leitura. A fonte é escolha de quem opera; o processo é o mesmo.
+
+- Conta de outro titular segue regra própria de consentimento: entra só
+  com a autorização daquela pessoa, nos canais dela.
+- Acesso somente de leitura onde basta ler; credenciais nunca ficam em
+  arquivo nem em conversa.
+
+## 2. Proposta a partir do extrato do último mês
+
+Com o extrato do último mês em mãos, a IA propõe a estrutura do controle:
+
+- **Contas** — os grandes destinos do dinheiro da família.
+- **Centros de Custo** — as naturezas de gasto e entrada dentro de cada
+  Conta.
+- **Descrições recorrentes** — os itens que se repetem todo mês, agrupados
+  a partir das contrapartes do extrato.
+
+Quem opera aprova a proposta ajustando: renomeia, junta o que é a mesma
+coisa, separa o que mistura naturezas diferentes, descarta o que foi
+pontual. A estrutura aprovada é registrada na planilha da família — a
+partir daí, só se usam Contas e Centros que existem nela.
+
+Do mesmo extrato saem as **linhas base do Setup Mensal**: as linhas
+recorrentes que formam a estrutura mínima de qualquer mês, identificadas
+por Conta, Centro de Custo e Descrição. Itens pontuais daquele mês ficam
+fora das linhas base.
+
+## 3. Mapeamento privado
+
+Definir, em privado, como o dinheiro real se liga ao modelo:
+
+- Qual conta bancária ou cartão alimenta qual Conta do controle.
+- Onde fica cada reserva (caixinhas, aplicações, saldos separados) e para
+  qual Conta ela conta.
+- Qual Centro absorve o resíduo pequeno de fechamento, se houver.
+- Os limiares de Status e o nível de autonomia inicial — o padrão é
+  começar acompanhado, alteração a alteração.
+
+## 4. Planilha da família
+
+Criar a planilha com as abas do método — dados, resumo com Status e
+pivot de previsto versus real — e registrar nela as Contas, os Centros
+e as linhas base aprovados. Saldos iniciais são anotados na aba de
+resumo: são o ponto de partida da primeira conferência de diferença.
+
+## 5. Primeira rodada acompanhada
+
+O setup termina rodando, não configurando: a primeira rodada segue o
+`processo.md` no nível acompanhado — conferência de saldo conta por
+conta, classificação proposta, lançamento um a um com Status conferido
+a cada passo. É nessa rodada que a estrutura proposta encontra a
+realidade: o que faltar vira ajuste de Conta, Centro ou Descrição, e
+cada correção que mudar uma regra vira registro em `decisoes/`.
+
+## 6. Rotina
+
+Combinar a frequência e o horário da rodada recorrente, conforme a fonte
+de dados: fonte que atualiza uma vez por dia pede rodada diária; extrato
+manual pede a frequência com que quem opera consegue enviar. A rotina
+só propõe; escrever na planilha segue o nível de autonomia vigente.

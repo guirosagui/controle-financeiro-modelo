@@ -29,5 +29,10 @@ bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
   manual, e as travas de leitura que valem para qualquer fonte
 - [`validacao.md`](validacao.md) — como validar gastos pendentes com
   outra pessoa da família, sem jargão do controle
+- [`agente.md`](agente.md) — o mapa do agente: os sete passos e o que
+  falta para outra família adotar
+- [`setup.md`](setup.md) — guia de instalação: inventário de contas e
+  cartões, proposta de estrutura a partir do extrato do último mês,
+  mapeamento privado e primeira rodada acompanhada
 - [`decisoes/`](decisoes/) — registro de decisões do método, com contexto e justificativa
 - [`AGENTS.md`](AGENTS.md) — instruções para a IA de quem adotar o modelo
