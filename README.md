@@ -23,14 +23,15 @@ Entregue este repositório à sua IA de preferência e cole este prompt:
 > Quero adotar o modelo de controle financeiro familiar deste repositório:
 > https://github.com/guirosagui/controle-financeiro-modelo
 >
-> Leia estes arquivos antes de começar:
-> - README: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/README.md
-> - AGENTS.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/AGENTS.md
-> - agente.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/agente.md
-> - setup.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/setup.md
-> - processo.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/processo.md
-> - regras-de-classificacao.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/regras-de-classificacao.md
-> - validacao.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/validacao.md
+> Leia estes documentos antes de começar (versão web, legível online):
+> - Visão geral: https://guirosagui.github.io/controle-financeiro-modelo/
+> - README: https://guirosagui.github.io/controle-financeiro-modelo/README.html
+> - AGENTS.md: https://guirosagui.github.io/controle-financeiro-modelo/AGENTS.html
+> - agente.md: https://guirosagui.github.io/controle-financeiro-modelo/agente.html
+> - setup.md: https://guirosagui.github.io/controle-financeiro-modelo/setup.html
+> - processo.md: https://guirosagui.github.io/controle-financeiro-modelo/processo.html
+> - regras-de-classificacao.md: https://guirosagui.github.io/controle-financeiro-modelo/regras-de-classificacao.html
+> - validacao.md: https://guirosagui.github.io/controle-financeiro-modelo/validacao.html
 >
 > Depois conduza o setup comigo, passo a passo: inventário das minhas
 > contas e cartões, escolha da fonte de dados e proposta de Contas,
