@@ -1,13 +1,15 @@
 ---
 layout: default
-title: Controle Financeiro Familiar — Modelo
+title: Skill de Controle Financeiro Familiar
 ---
 
-# Controle Financeiro Familiar — Modelo
+# Skill de Controle Financeiro Familiar
 
-Método de controle financeiro familiar operado com IA: a planilha é a
-fonte oficial dos números, a IA recebe os extratos, propõe classificações
-e faz os cálculos, e cada alteração é validada pela prova real dos saldos.
+Skill para uma IA operar o controle financeiro de uma família: a planilha
+é a fonte oficial dos números, a IA recebe os extratos, propõe
+classificações e faz os cálculos, e cada alteração é validada pela prova
+real dos saldos. O agente é a IA que executa esta skill com memória,
+ferramentas, rotina e autonomia combinada.
 
 Esta página existe para qualquer IA conseguir ler o método online.
 O repositório é a fonte:
@@ -16,8 +18,8 @@ O repositório é a fonte:
 ## Documentos
 
 - [README](README.html) — visão geral e prompt inicial
-- [AGENTS.md](AGENTS.html) — instruções para a IA que opera o modelo
-- [agente.md](agente.html) — o modelo como agente: o que já existe e o que falta
+- [AGENTS.md](AGENTS.html) — instruções para a IA que executa a skill
+- [skill.md](skill.html) — o que é a skill, sua diferença para o agente e o que falta
 - [setup.md](setup.html) — guia de instalação para uma nova família
 - [processo.md](processo.html) — o processo completo, passo a passo
 - [regras-de-classificacao.md](regras-de-classificacao.html) — Conta, Centro de Custo e Descrição

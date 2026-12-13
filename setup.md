@@ -1,10 +1,10 @@
-# Setup do agente — guia de instalação
+# Setup da skill — guia de instalação
 
-O setup é a etapa em que o modelo genérico vira o agente de uma família
-específica. Ele é conduzido pela IA, em conversa com quem vai operar, e
-termina com a primeira rodada acompanhada. Nada do que é definido aqui vai
-para este repositório: contas, mapeamentos e valores vivem na memória
-privada do agente daquela família e na planilha dela.
+O setup é a etapa em que a skill genérica é instalada para uma família
+específica, na IA que ela escolher. Ele é conduzido pela IA, em conversa
+com quem vai operar, e termina com a primeira rodada acompanhada. Nada do
+que é definido aqui vai para este repositório: contas, mapeamentos e
+valores vivem na memória privada daquela família e na planilha dela.
 
 ## 1. Inventário — contas, cartões e fonte de dados
 
