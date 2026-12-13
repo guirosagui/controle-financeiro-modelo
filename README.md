@@ -34,5 +34,7 @@ bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
 - [`setup.md`](setup.md) — guia de instalação: inventário de contas e
   cartões, proposta de estrutura a partir do extrato do último mês,
   mapeamento privado e primeira rodada acompanhada
+- `planilha-modelo.xlsx` — planilha vazia de partida, com as abas Dados,
+  Resumo (com Status) e Pivot e as fórmulas do método
 - [`decisoes/`](decisoes/) — registro de decisões do método, com contexto e justificativa
 - [`AGENTS.md`](AGENTS.md) — instruções para a IA de quem adotar o modelo

@@ -1,5 +1,6 @@
 # Dados pessoais e financeiros nunca entram neste repositório
 *.xlsx
+!planilha-modelo.xlsx
 *.xls
 *.csv
 *.ods

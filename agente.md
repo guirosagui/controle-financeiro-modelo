@@ -30,7 +30,8 @@ privada daquela família e um nível de autonomia combinado.
 
 ## O que falta para outra pessoa adotar
 
-- Uma planilha-modelo vazia, com as abas e fórmulas do método e nenhum dado.
+- ~~Uma planilha-modelo vazia~~ — feita: `planilha-modelo.xlsx`, com as
+  abas Dados, Resumo (com Status) e Pivot, fórmulas do método e nenhum dado.
 - O guia de instalação ([`setup.md`](setup.md)): inventário de contas e
   cartões, proposta de Contas/Centros/Descrições a partir do extrato do
   último mês, mapeamento privado, nível de autonomia e primeira rodada.
