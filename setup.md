@@ -31,16 +31,26 @@ Status para provar.
 
 Com o extrato em mãos, a IA propõe a estrutura do controle:
 
-- **Contas** — os grandes destinos do dinheiro da família.
+- **Contas** — os grandes destinos do dinheiro da família. Banco e
+  cartão são instituições e meios de pagamento, não Contas do modelo.
 - **Centros de Custo** — as naturezas de gasto e entrada dentro de cada
-  Conta.
+  Conta, propostas a partir do padrão real do extrato, com a evidência
+  que as sustenta (contrapartes, recorrência, peso no mês) — não de uma
+  taxonomia genérica de orçamento doméstico. Gavetas vagas que misturam
+  naturezas diferentes são sinal de proposta fraca.
+- **Centro de entrada** — a proposta inclui sempre como as receitas
+  entram na estrutura (salário e outras entradas são Centros, com
+  Descrições próprias), não só os gastos.
 - **Descrições recorrentes** — os itens que se repetem todo mês, agrupados
   a partir das contrapartes do extrato.
 
 Quem opera aprova a proposta ajustando: renomeia, junta o que é a mesma
 coisa, separa o que mistura naturezas diferentes, descarta o que foi
-pontual. A estrutura aprovada é registrada na planilha da família — a
-partir daí, só se usam Contas e Centros que existem nela.
+pontual. A aprovação é em blocos — Contas, depois Centros, depois
+Descrições e linhas base — para não virar dezenas de perguntas, mantido
+o direito de corrigir item a item dentro de cada bloco. A estrutura
+aprovada é registrada na planilha da família — a partir daí, só se usam
+Contas e Centros que existem nela.
 
 Do mesmo extrato saem as **linhas base do Setup Mensal**: as linhas
 recorrentes que formam a estrutura mínima de qualquer mês, identificadas
