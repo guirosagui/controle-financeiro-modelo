@@ -18,9 +18,18 @@ leitura. A fonte é escolha de quem opera; o processo é o mesmo.
 - Acesso somente de leitura onde basta ler; credenciais nunca ficam em
   arquivo nem em conversa.
 
-## 2. Proposta a partir do extrato do último mês
+## 2. Proposta a partir de um extrato recente
 
-Com o extrato do último mês em mãos, a IA propõe a estrutura do controle:
+Nesta fase, o extrato é amostra, não prova. Qualquer extrato recente
+serve — dias a mais ou a menos, período não fechado, sem saldo inicial
+nem final: nada disso impede a proposta. A IA só precisa enxergar o
+padrão de gastos e entradas da família para propor a estrutura; não se
+pede conciliação, saldo de abertura ou período exato nesta etapa. O
+rigor de conferência por diferença de saldos pertence à rotina e à
+primeira rodada acompanhada (passo 5), quando já existe planilha e
+Status para provar.
+
+Com o extrato em mãos, a IA propõe a estrutura do controle:
 
 - **Contas** — os grandes destinos do dinheiro da família.
 - **Centros de Custo** — as naturezas de gasto e entrada dentro de cada
