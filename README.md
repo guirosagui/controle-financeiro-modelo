@@ -20,13 +20,23 @@ bancária. Os dados vivem fora daqui, na planilha de quem usa o modelo.
 
 Entregue este repositório à sua IA de preferência e cole este prompt:
 
-> Quero adotar o modelo de controle financeiro familiar deste repositório.
-> Leia o `AGENTS.md`, o `agente.md` e o `setup.md` e conduza o setup
-> comigo, passo a passo: inventário das minhas contas e cartões, escolha
-> da fonte de dados e proposta de Contas, Centros de Custo e Descrições
-> a partir do extrato do meu último mês. Não presuma nada sobre a minha
-> família — pergunte. Começamos no nível de autonomia acompanhado:
-> você propõe, eu aprovo, alteração a alteração.
+> Quero adotar o modelo de controle financeiro familiar deste repositório:
+> https://github.com/guirosagui/controle-financeiro-modelo
+>
+> Leia estes arquivos antes de começar:
+> - README: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/README.md
+> - AGENTS.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/AGENTS.md
+> - agente.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/agente.md
+> - setup.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/setup.md
+> - processo.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/processo.md
+> - regras-de-classificacao.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/regras-de-classificacao.md
+> - validacao.md: https://raw.githubusercontent.com/guirosagui/controle-financeiro-modelo/master/validacao.md
+>
+> Depois conduza o setup comigo, passo a passo: inventário das minhas
+> contas e cartões, escolha da fonte de dados e proposta de Contas,
+> Centros de Custo e Descrições a partir do extrato do meu último mês.
+> Não presuma nada sobre a minha família — pergunte. Começamos no nível
+> de autonomia acompanhado: você propõe, eu aprovo, alteração a alteração.
 
 ## Arquivos
 
