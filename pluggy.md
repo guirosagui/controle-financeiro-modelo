@@ -41,6 +41,10 @@ Nasceram da leitura automática, mas valem para qualquer fonte:
 - **Cartão separado por mês de fatura.** Para o termo de saldo vale só a
   fatura em aberto, nunca o saldo total do cartão; os itens lançam no
   mês da compra e as parcelas futuras esperam o mês delas.
+- **Marca d'água da rodada.** Guardar a data da transação mais recente
+  já processada, avançar só após rodada lançada, buscar com folga e
+  deduplicar por identificador, e espelhar a data numa célula visível ao
+  lado do Status (ver [`processo.md`](processo.md)).
 - **Limites da fonte são declarados.** Se a fonte só traz data, nome e
   valor, é só isso que a classificação — e a validação com outra pessoa
   — pode usar. Hora e tipo de cartão só entram quando a fonte traz.

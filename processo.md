@@ -135,6 +135,27 @@ em qualquer nível de autonomia. Cotação de investimentos não deve afetar
 o Status: uma linha de rendimentos pendentes na aba Dados balanceia esse
 efeito, para a prova medir classificação, não mercado.
 
+## Marca d'água — até onde a rotina já processou
+
+A rotina guarda uma **marca d'água**: a data da transação mais recente
+já processada e lançada. É o marcador de "já vi até aqui" que separa o
+que é novo do que já entrou na planilha.
+
+- A marca só avança depois de uma rodada bem-sucedida e lançada. Rodada
+  que parou por divergência, classificação incerta ou fonte defasada não
+  avança a marca: o que ficou pendente continua "novo" na próxima rodada.
+- A busca da rodada seguinte parte da marca, com folga de alguns dias
+  para trás e deduplicação por identificador da transação, para capturar
+  lançamento que a fonte itemizou com atraso sem duplicar o que já foi
+  lançado.
+- A marca fica registrada onde a rotina lê (arquivo ou memória privada
+  de quem opera) e **espelhada numa célula visível da aba Resumo, ao
+  lado do Status** — por exemplo, `Fonte até DD/MM/AAAA`. O arquivo é a
+  fonte que a rotina lê; a célula é o espelho para quem opera enxergar
+  de relance, junto do Status, até onde o controle está atualizado, sem
+  depender da memória da IA. Editar a célula não muda a marca; quem
+  manda é o registro da rotina.
+
 ## Setup Mensal — preparar o mês
 
 No começo de cada mês, criar na aba Dados as linhas preparadas daquele
